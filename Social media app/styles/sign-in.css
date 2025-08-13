@@ -1,0 +1,133 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: rgb(232, 231, 231);
+  border-radius: 5px;
+  width: 28%;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* For small Devices */
+@media (min-width: 0px) and (max-width: 576px) {
+  .container{
+    width: 60%;
+    height: 100%;
+  }
+}
+
+/* For Tablets */
+@media (min-width: 577px) and (max-width: 768px) {
+  .container{
+  width: 70%;
+  height: 95%;
+  }
+}
+
+/* For Laptops and Computers*/
+@media (min-width: 769px) and (max-width: 992px) {
+  .container{
+  width: 50%;
+  height: 95%;
+  }
+}
+
+/* For large Devices */
+@media (min-width: 993px){
+  .container{
+  width: 40%;
+  height: 95%;
+  }
+}
+
+.sign-in-logo{
+  display: flex;
+  justify-content: center;
+  margin-top: 2%;
+  height: 29%;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-name-input, 
+.password-input {
+  width: 220px;
+  /* height: 40px; */
+  border-radius: 30px;
+  border-style: none;
+  padding: 20px;
+  font-size: 15px;
+  display: flex;
+}
+
+.user-name-input-container p,
+.password-input-container p {
+  color: rgb(0, 0, 0);
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2px;
+}
+
+button {
+  justify-content: center;
+  align-items: center;
+  width: 150px;
+  height: 30px;
+  border-style: none;
+  border-radius: 7px;
+  color: white;
+  background-color: rgb(192, 144, 56);
+  font-weight: 600;
+  font-size: 15px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color, 0.3s;
+}
+
+button:hover {
+  background-color: rgb(174, 124, 33);
+}
+
+.error {
+  display: none;
+  color: rgb(220, 2, 2);
+}
+
+.error-shown {
+  display: block;
+}
+
+.forgot-password-text {
+  margin-left: 25%;
+  margin-top: 10px;
+  font-size: 15px;
+  color: rgb(75, 75, 75);
+}
+
+.sign-up-text {
+  position: relative;
+  bottom: 141px;
+  left: 10px;
+  color: rgb(75, 75, 75);
+}

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/index.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <title>Social media app</title>
+</head>
+
+<body>
+  <div class="main flex">
+    <div class="left-sidebar border-r-1 border-r-gray-400 w-60">
+      <div class="logo-container h-16 flex justify-center items-center">
+        <h1 class="font-extrabold text-2xl tracking-tight text-black mb-4">Muizz</h1>
+      </div>
+
+      <div class="utilities flex flex-col items-center gap-9 h-screen justify-center pb-22">
+        <p class="text-lg cursor-pointer font-bold">Home</p>
+        <p class="text-lg cursor-pointer">Search</p>
+        <p class="text-lg cursor-pointer">Explore</p>
+        <p class="text-lg cursor-pointer">Reels</p>
+        <p class="text-lg cursor-pointer">Message</p>
+        <a href="saved-posts.html"><p class="text-lg cursor-pointer">Saved</p></a>
+      </div>
+    </div>
+
+    <div class="middle-section flex justify-center flex-1 flex-col items-center">
+      <div class="for-hidden hidden">
+        <form class=" bg-gray-400 w-80 h-96 flex flex-col gap-6 justify-center items-center">
+          <div class="">
+            <input class="hidden username bg-gray-700" type="text" placeholder="username">
+          </div>
+
+          <div class="flex flex-col items-center">
+            <div class="flex items-center">
+              <input class="profile-pic p-0 m-0 hidden" type="file">
+            </div>
+          </div>
+
+          <div class="flex flex-col items-center">
+            <div class="flex items-center">
+              <input class="post-pic p-0 m-0 hidden" type="file">
+              <button onclick="document.querySelector('.post-pic').click()">Choose post pic</button>
+            </div>
+          </div>
+
+          <div>
+            <input class="description bg-gray-700" type="text" placeholder="description">
+          </div>
+
+          <button type="submit" onclick="
+    document.querySelector('.for-hidden').classList.add('hidden');
+    ">Submit</button>
+
+          <button class="discard-btn" type="button">Discard</button>
+        </form>
+      </div>
+
+      <div class="main">
+        <div class="container">
+          <header>
+            <div class="logo-container h-16 flex justify-center items-center">
+              <h1 class="font-extrabold text-2xl tracking-tight text-black mb-4">Muizz</h1>
+            </div>
+
+            <div class="stories-container flex justify-center gap-8">
+              <div class="story-details cursor-pointer">
+                <div class="story-image-container">
+                  <img class="story-image border-2 border-gray-500 p-0.5 w-16 h-16 rounded-full"
+                    src="images/sunset.jpg">
+                </div>
+                <div>
+                  <p class="text-sm">muizz_gull</p>
+                </div>
+              </div>
+
+              <div class="story-details cursor-pointer">
+                <div class="story-image-container">
+                  <img class="story-image border-2 border-gray-500 p-0.5 w-16 h-16 rounded-full"
+                    src="images/sunset.jpg">
+                </div>
+                <div class="">
+                  <p class="text-sm">ahsan_khan</p>
+                </div>
+              </div>
+
+              <div class="story-details cursor-pointer">
+                <div class="story-image-container">
+                  <img class="story-image border-2 border-gray-500 p-0.5 w-16 h-16 rounded-full"
+                    src="images/sunset.jpg">
+                </div>
+                <div>
+                  <p class="text-sm">uzair_khan</p>
+                </div>
+              </div>
+
+              <!-- <div class="story-details cursor-pointer">
+                <div class="story-image-container">
+                  <img class="story-image border-2 border-gray-500 p-0.5 w-16 h-16 rounded-full"
+                    src="images/sunset.jpg">
+                </div>
+                <div>
+                  <p class="text-sm">alian_khan</p>
+                </div>
+              </div> -->
+
+              <!-- <div class="story-details cursor-pointer">
+                <div class="story-image-container">
+                  <img class="story-image border-2 border-gray-500 p-0.5 w-16 h-16 rounded-full"
+                    src="images/sunset.jpg">
+                </div>
+                <div>
+                  <p class="text-sm">hamza_khan</p>
+                </div>
+              </div> -->
+
+              <!-- <div class="story-details cursor-pointer">
+                <div class="story-image-container">
+                  <img class="story-image border-2 border-gray-500 p-0.5 w-16 h-16 rounded-full"
+                    src="images/sunset.jpg">
+                </div>
+                <div>
+                  <p class="text-sm">umer_khan</p>
+                </div>
+              </div> -->
+
+              <div class="story-details cursor-pointer">
+                <div class="story-image-container">
+                  <img class="story-image border-2 border-gray-500 p-0.5 w-16 h-16 rounded-full"
+                    src="images/sunset.jpg">
+                </div>
+                <div>
+                  <p class="text-sm">muizz_gull</p>
+                </div>
+
+              </div>
+
+            </div>
+
+            <div class="flex justify-center mt-8">
+              <button class="add-post-btn cursor-pointer">Add Post</button>
+            </div>
+          </header>
+
+          <!-- main page -->
+          <div class="main-page flex justify-center">
+            <div class="posts-container flex flex-col">
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script src="scripts/index.js" type="module"></script>
+</body>
+
+</html>

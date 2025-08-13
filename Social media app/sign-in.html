@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/sign-in.css">
+  <title>Sign In Page</title>
+</head>
+<body>
+  <div class="main">
+    <p class="checking"></p>
+    <div class="container">
+      <div class="sign-in-logo">
+        <h1>Sign In</h1>
+      </div>
+      <a class="sign-up-text" href="sign-up.html">Sign up</a>
+      <div class="input-container">
+        <div class="user-name-input-container">
+          <p>Enter your Username</p>
+        <input class="user-name-input" type="text" required placeholder="example">
+        </div>
+        <div class="password-input-container">
+          <p>Enter your Password</p>
+        <input class="password-input" type="password" required placeholder="example123">
+        <a class="forgot-password-text" href="forgot-password.html">Forgot Password</a>
+        </div>
+
+        <button>Sign In</button>
+        <p class="error">Incorrect username or password!</p>
+    </div>
+  </div>
+  
+  <script src="scripts/signIn.js" type="module"></script>
+</body>
+</html>

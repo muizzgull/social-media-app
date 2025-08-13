@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/sign-up.css">
+  <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+
+  <title>Sign Up Page</title>
+</head>
+
+<body>
+  <div class="main">
+    <div class="container">
+      <div class="sign-up-logo">
+        <h1>Sign Up</h1>
+      </div>
+
+      <div class="profile-image-container">
+      </div>
+      
+      <div class="profile-pic-container">
+        <label class="profile-pic-text">Add a profile picture</label>
+        <input class="profile-pic" type="file">
+        <div class="hi"></div>
+      </div>
+
+      <div class="input-container">
+        <p class="username-error">username must contains atleast 3 characters</p>
+        <p class="password-error">Password must contains atleast 8 characters</p>
+        <p class="code-error">code must be 6 digits</p>
+
+
+        <div class="user-name-input-container">
+          <p class="flex justify-center">Create your Username</p>
+          <input class="user-name-input" type="text" required placeholder="example">
+        </div>
+
+        <div class="password-input-container ">
+          <p>Create your Password</p>
+          <input class="password-input" type="password" required placeholder="example123">
+        </div>
+
+        <div class="code-input-container">
+          <p>Create your Code</p>
+          <input class="code-input" type="text" required placeholder="123456">
+
+          <div class="learn-container">
+          <p class="learn-text-container">
+
+            <a class="learn-text" href="#">Learn</a>
+            &nbspabout code
+
+          </p>
+          </div>
+
+        </div>
+
+        <p class="learn-code">This code will be used in case you want to reset your <br>  &nbsp &nbsp  &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp  password.
+          <a class="hide-text" href="#">hide</a>
+        </p>
+
+
+        <button>Sign Up</button>
+        <p class="account-created-msg">Your account has been created</p>
+        <p class="sign-in-page-link">Now Press <a href="sign-in.html">Sign in</a> to sign in</p>
+
+      </div>
+    </div>
+
+    <script src="scripts/signUp.js" type="module"></script>
+</body>
+
+</html>
